@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Fuel Finder",
-  "checkedAt": "2026-11-28T18:31:21.015Z",
-  "changedAt": "2026-11-28T18:31:21.015Z",
+  "checkedAt": "2026-11-29T00:31:19.328Z",
+  "changedAt": "2026-11-29T00:31:19.328Z",
   "sites": [
     {
       "key": "brooke-garage",
@@ -672,24 +672,6 @@
   "history": {
     "brooke-garage": [
       {
-        "date": "2026-10-29",
-        "unleaded": {
-          "ours": 169.9,
-          "cheapest": 167.9,
-          "average": 172.1
-        },
-        "diesel": {
-          "ours": 198.9,
-          "cheapest": 194.9,
-          "average": 199
-        },
-        "premiumUnleaded": {
-          "ours": 178.9,
-          "cheapest": 179.9,
-          "average": 191.5
-        }
-      },
-      {
         "date": "2026-10-30",
         "unleaded": {
           "ours": 169.9,
@@ -1195,6 +1177,24 @@
       },
       {
         "date": "2026-11-28",
+        "unleaded": {
+          "ours": 154.9,
+          "cheapest": 146.9,
+          "average": 153.6
+        },
+        "diesel": {
+          "ours": 187.9,
+          "cheapest": 182.9,
+          "average": 187.8
+        },
+        "premiumUnleaded": {
+          "ours": 169.9,
+          "cheapest": 160.9,
+          "average": 173.3
+        }
+      },
+      {
+        "date": "2026-11-29",
         "unleaded": {
           "ours": 154.9,
           "cheapest": 146.9,
