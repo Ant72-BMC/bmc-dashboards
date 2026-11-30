@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Fuel Finder",
-  "checkedAt": "2026-11-29T11:01:29.056Z",
-  "changedAt": "2026-11-29T11:01:29.056Z",
+  "checkedAt": "2026-11-30T11:31:25.163Z",
+  "changedAt": "2026-11-30T11:31:25.163Z",
   "sites": [
     {
       "key": "brooke-garage",
@@ -39,10 +39,10 @@
           "supermarket": false,
           "role": "direct",
           "found": true,
-          "unleaded": 153.9,
-          "diesel": 185.9,
-          "premiumUnleaded": 165.9,
-          "lastUpdated": "2026-11-28T09:23:57.530Z"
+          "unleaded": 151.9,
+          "diesel": 183.9,
+          "premiumUnleaded": 163.9,
+          "lastUpdated": "2026-11-30T07:22:55.114Z"
         },
         {
           "nodeId": "795fc4e49ca36fdea8146dbd7be98b95412f4dfcd9a8c77c2a5fd4e1c3779543",
@@ -95,10 +95,10 @@
           "supermarket": true,
           "role": "direct",
           "found": true,
-          "unleaded": 148.7,
-          "diesel": 184.7,
+          "unleaded": 147.7,
+          "diesel": 183.7,
           "premiumUnleaded": null,
-          "lastUpdated": "2026-11-27T16:54:01.000Z"
+          "lastUpdated": "2026-11-29T21:00:37.000Z"
         },
         {
           "nodeId": "8e436da1d04a4fe80dc9e3a547fa70ed8f006b7ad6710ac71a27f625c2ad5ceb",
@@ -361,10 +361,10 @@
           "supermarket": false,
           "role": "direct",
           "found": true,
-          "unleaded": 155.9,
+          "unleaded": 153.9,
           "diesel": 189.9,
           "premiumUnleaded": 179.9,
-          "lastUpdated": "2026-11-27T10:14:23.000Z"
+          "lastUpdated": "2026-11-30T11:02:06.000Z"
         },
         {
           "nodeId": "b568fa532e2cac4b9cbd15a3942f2e7109eeb1f4af2e2542b45d4fe2a1aeda7a",
@@ -640,7 +640,7 @@
           "ours": 149.9,
           "cheapest": 146.9,
           "cheapestLabel": "Jet Castle Service Station",
-          "average": 153.4,
+          "average": 153.2,
           "rank": 5,
           "of": 33,
           "excluded": []
@@ -649,8 +649,8 @@
           "ours": 184.9,
           "cheapest": 182.9,
           "cheapestLabel": "Jet Castle Service Station",
-          "average": 187.8,
-          "rank": 4,
+          "average": 187.7,
+          "rank": 5,
           "of": 33,
           "excluded": []
         },
@@ -658,7 +658,7 @@
           "ours": 159.9,
           "cheapest": 160.9,
           "cheapestLabel": "Tesco Harford Bridge",
-          "average": 173.2,
+          "average": 173.1,
           "rank": 1,
           "of": 28,
           "excluded": [
@@ -671,24 +671,6 @@
   ],
   "history": {
     "brooke-garage": [
-      {
-        "date": "2026-10-30",
-        "unleaded": {
-          "ours": 169.9,
-          "cheapest": 167.9,
-          "average": 171.7
-        },
-        "diesel": {
-          "ours": 198.9,
-          "cheapest": 194.9,
-          "average": 198.9
-        },
-        "premiumUnleaded": {
-          "ours": 178.9,
-          "cheapest": 179.9,
-          "average": 190.7
-        }
-      },
       {
         "date": "2026-10-31",
         "unleaded": {
@@ -1209,6 +1191,24 @@
           "ours": 159.9,
           "cheapest": 160.9,
           "average": 173.2
+        }
+      },
+      {
+        "date": "2026-11-30",
+        "unleaded": {
+          "ours": 149.9,
+          "cheapest": 146.9,
+          "average": 153.2
+        },
+        "diesel": {
+          "ours": 184.9,
+          "cheapest": 182.9,
+          "average": 187.7
+        },
+        "premiumUnleaded": {
+          "ours": 159.9,
+          "cheapest": 160.9,
+          "average": 173.1
         }
       }
     ]
