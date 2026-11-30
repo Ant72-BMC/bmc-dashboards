@@ -259,9 +259,10 @@
     <div class="stats-row" style="margin-top:10px">
       <div class="stat"><div class="stat-label">Brooke</div><div class="stat-value blue" id="inv-brooke">—</div><div class="stat-unit" id="inv-brooke-sub">on website</div></div>
       <div class="stat"><div class="stat-label">Norwich</div><div class="stat-value blue" id="inv-norwich">—</div><div class="stat-unit" id="inv-norwich-sub">on website</div></div>
-      <div class="stat"><div class="stat-label">Reserved</div><div class="stat-value purple" id="inv-reserved">—</div><div class="stat-unit">£99 deposit paid</div></div>
+      <div class="stat"><div class="stat-label">Swainsthorpe</div><div class="stat-value blue" id="inv-swainsthorpe">—</div><div class="stat-unit" id="inv-swainsthorpe-sub">on website</div></div>
     </div>
     <div class="stats-row" style="margin-top:10px">
+      <div class="stat"><div class="stat-label">Reserved</div><div class="stat-value purple" id="inv-reserved">—</div><div class="stat-unit">£99 deposit paid</div></div>
       <div class="stat"><div class="stat-label">Great Value</div><div class="stat-value green" id="inv-great">—</div><div class="stat-unit">on website</div></div>
       <div class="stat"><div class="stat-label">Last Sync</div><div class="stat-value green" id="inv-sync">—</div><div class="stat-unit">Autotrader → Sanity</div></div>
     </div>
@@ -402,6 +403,8 @@ async function loadInventory() {
       "brookeAll": count(*[${ACTIVE} && ${LOC} == "Brooke"]),
       "norwich": count(*[${PUBLISHED} && ${LOC} == "Norwich"]),
       "norwichAll": count(*[${ACTIVE} && ${LOC} == "Norwich"]),
+      "swainsthorpe": count(*[${PUBLISHED} && ${LOC} == "Swainsthorpe"]),
+      "swainsthorpeAll": count(*[${ACTIVE} && ${LOC} == "Swainsthorpe"]),
       "reserved": count(*[${PUBLISHED} && reserved.isReserved == true]),
       "great": count(*[${PUBLISHED} && pricing.priceIndicatorText == "great"])
     }`);
@@ -421,6 +424,8 @@ async function loadInventory() {
     document.getElementById('inv-brooke-sub').textContent = `on website · ${inv.brookeAll} in Sanity`;
     document.getElementById('inv-norwich').textContent = inv.norwich;
     document.getElementById('inv-norwich-sub').textContent = `on website · ${inv.norwichAll} in Sanity`;
+    document.getElementById('inv-swainsthorpe').textContent = inv.swainsthorpe;
+    document.getElementById('inv-swainsthorpe-sub').textContent = `on website · ${inv.swainsthorpeAll} in Sanity`;
     document.getElementById('inv-great').textContent = inv.great;
     document.getElementById('inv-sync').textContent = '< 7d';
     document.getElementById('s-vehicles').textContent = `${inv.total} / ${inv.published}`;
