@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Fuel Finder",
-  "checkedAt": "2026-12-02T07:30:53.698Z",
-  "changedAt": "2026-12-02T07:30:53.698Z",
+  "checkedAt": "2026-12-02T13:31:24.123Z",
+  "changedAt": "2026-12-02T13:31:24.123Z",
   "sites": [
     {
       "key": "brooke-garage",
@@ -39,10 +39,10 @@
           "supermarket": false,
           "role": "direct",
           "found": true,
-          "unleaded": 151.9,
+          "unleaded": 149.9,
           "diesel": 183.9,
-          "premiumUnleaded": 163.9,
-          "lastUpdated": "2026-11-30T07:22:55.114Z"
+          "premiumUnleaded": 161.9,
+          "lastUpdated": "2026-12-02T09:39:57.327Z"
         },
         {
           "nodeId": "795fc4e49ca36fdea8146dbd7be98b95412f4dfcd9a8c77c2a5fd4e1c3779543",
@@ -227,10 +227,10 @@
           "supermarket": false,
           "role": "direct",
           "found": true,
-          "unleaded": 155.9,
+          "unleaded": 153.9,
           "diesel": 189.9,
-          "premiumUnleaded": 184.9,
-          "lastUpdated": "2026-12-01T16:30:15.000Z"
+          "premiumUnleaded": 179.9,
+          "lastUpdated": "2026-12-02T10:50:21.000Z"
         },
         {
           "nodeId": "e88be1df777d3a4ae04edc3827f6f9ab83fb01a24a4f53506cda06fdfebc7ba0",
@@ -285,10 +285,10 @@
           "supermarket": false,
           "role": "direct",
           "found": true,
-          "unleaded": 156.5,
-          "diesel": 189.6,
-          "premiumUnleaded": 176,
-          "lastUpdated": "2026-11-27T09:17:23.000Z"
+          "unleaded": 159.5,
+          "diesel": 191.1,
+          "premiumUnleaded": 175,
+          "lastUpdated": "2026-12-02T11:24:13.000Z"
         },
         {
           "nodeId": "04dbf02f9ac114bfc8e89e96f7172b5b87a5b58f3d8dfed947ac242be4e741f5",
@@ -476,10 +476,10 @@
           "supermarket": false,
           "role": "direct",
           "found": true,
-          "unleaded": 154.9,
+          "unleaded": 152.9,
           "diesel": 186.9,
-          "premiumUnleaded": 179.9,
-          "lastUpdated": "2026-11-28T12:10:04.000Z"
+          "premiumUnleaded": 174.9,
+          "lastUpdated": "2026-12-02T10:49:21.000Z"
         },
         {
           "nodeId": "3ec68782dadfdf32cb5bc7d5f06cd4b2f01276d09553bcb6573c8a8c9e6f9351",
@@ -569,10 +569,10 @@
           "supermarket": false,
           "role": "direct",
           "found": true,
-          "unleaded": 155.9,
-          "diesel": 191.9,
-          "premiumUnleaded": 175.9,
-          "lastUpdated": "2026-12-01T10:24:21.000Z"
+          "unleaded": 153.9,
+          "diesel": 187.9,
+          "premiumUnleaded": 173.9,
+          "lastUpdated": "2026-12-02T10:16:10.000Z"
         },
         {
           "nodeId": "53b28468e07172ef5def62f64cc642dfcb3f73794df1d6078bd45230b45c718a",
@@ -640,7 +640,7 @@
           "ours": 149.9,
           "cheapest": 145.9,
           "cheapestLabel": "Jet Castle Service Station",
-          "average": 151.9,
+          "average": 151.7,
           "rank": 9,
           "of": 33,
           "excluded": []
@@ -649,22 +649,20 @@
           "ours": 184.9,
           "cheapest": 179.7,
           "cheapestLabel": "Harvest Energy (Progress Fuels)",
-          "average": 186.5,
+          "average": 186.4,
           "rank": 7,
           "of": 33,
           "excluded": []
         },
         "premiumUnleaded": {
           "ours": 159.9,
-          "cheapest": 160.9,
-          "cheapestLabel": "Sainsbury's Queens Road",
-          "average": 172.2,
-          "rank": 1,
-          "of": 26,
+          "cheapest": 158.9,
+          "cheapestLabel": "Tesco Harford Bridge",
+          "average": 170.7,
+          "rank": 3,
+          "of": 28,
           "excluded": [
-            "Tesco Harford Bridge",
             "Shell Hales",
-            "Tesco Earlham Road Express",
             "Harvest Energy (Progress Fuels)"
           ]
         }
@@ -1200,17 +1198,17 @@
         "unleaded": {
           "ours": 149.9,
           "cheapest": 145.9,
-          "average": 151.9
+          "average": 151.7
         },
         "diesel": {
           "ours": 184.9,
           "cheapest": 179.7,
-          "average": 186.5
+          "average": 186.4
         },
         "premiumUnleaded": {
           "ours": 159.9,
-          "cheapest": 160.9,
-          "average": 172.2
+          "cheapest": 158.9,
+          "average": 170.7
         }
       }
     ]
