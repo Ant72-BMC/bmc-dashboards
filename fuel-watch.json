@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Fuel Finder",
-  "checkedAt": "2026-12-03T02:31:35.979Z",
-  "changedAt": "2026-12-03T02:31:35.979Z",
+  "checkedAt": "2026-12-03T06:31:15.585Z",
+  "changedAt": "2026-12-03T06:31:15.585Z",
   "sites": [
     {
       "key": "brooke-garage",
@@ -171,10 +171,10 @@
           "supermarket": true,
           "role": "direct",
           "found": true,
-          "unleaded": 150.9,
-          "diesel": 186.9,
-          "premiumUnleaded": 162.9,
-          "lastUpdated": "2026-11-29T07:35:47.000Z"
+          "unleaded": 148.9,
+          "diesel": 184.9,
+          "premiumUnleaded": 160.9,
+          "lastUpdated": "2026-12-03T06:04:37.000Z"
         },
         {
           "nodeId": "9413600ac2534b2d02b6927a2b8edafc482b6d5add45b8bd8c6f15a672373911",
@@ -208,10 +208,10 @@
           "supermarket": true,
           "role": "direct",
           "found": true,
-          "unleaded": 148.9,
+          "unleaded": 146.9,
           "diesel": 184.9,
-          "premiumUnleaded": 160.9,
-          "lastUpdated": "2026-11-29T06:54:25.000Z"
+          "premiumUnleaded": 158.9,
+          "lastUpdated": "2026-12-03T05:59:36.000Z"
         },
         {
           "nodeId": "fd07fad71453cf5a6827fc43c377e7991cc6c6f0b5d0b9994dce580f32626c26",
@@ -640,8 +640,8 @@
           "ours": 149.9,
           "cheapest": 145.9,
           "cheapestLabel": "Morrisons Albion Way",
-          "average": 151.3,
-          "rank": 10,
+          "average": 151.2,
+          "rank": 11,
           "of": 33,
           "excluded": []
         },
@@ -649,17 +649,17 @@
           "ours": 184.9,
           "cheapest": 179.7,
           "cheapestLabel": "Harvest Energy (Progress Fuels)",
-          "average": 186,
+          "average": 185.9,
           "rank": 9,
           "of": 33,
           "excluded": []
         },
         "premiumUnleaded": {
           "ours": 159.9,
-          "cheapest": 159.9,
-          "cheapestLabel": "Tesco Norwich Extra",
-          "average": 171.5,
-          "rank": 1,
+          "cheapest": 158.9,
+          "cheapestLabel": "Sainsbury's Queens Road",
+          "average": 171.3,
+          "rank": 2,
           "of": 26,
           "excluded": [
             "Tesco Harford Bridge",
@@ -1200,17 +1200,17 @@
         "unleaded": {
           "ours": 149.9,
           "cheapest": 145.9,
-          "average": 151.3
+          "average": 151.2
         },
         "diesel": {
           "ours": 184.9,
           "cheapest": 179.7,
-          "average": 186
+          "average": 185.9
         },
         "premiumUnleaded": {
           "ours": 159.9,
-          "cheapest": 159.9,
-          "average": 171.5
+          "cheapest": 158.9,
+          "average": 171.3
         }
       }
     ]
