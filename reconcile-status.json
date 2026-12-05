@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T13:00:02.387Z",
+  "timestamp": "2026-12-05T17:00:01.717Z",
   "ok": true,
   "match": false,
   "autotraderTotal": 442,
@@ -9,9 +9,9 @@
   "byAdvertiser": {
     "833349": {
       "location": "Brooke",
-      "autotrader": 321,
-      "sanity": 320,
-      "onWebsite": 291,
+      "autotrader": 322,
+      "sanity": 321,
+      "onWebsite": 292,
       "hiddenFromWebsite": 29,
       "match": false,
       "diff": -1,
@@ -24,9 +24,9 @@
     },
     "10043362": {
       "location": "Norwich",
-      "autotrader": 102,
-      "sanity": 102,
-      "onWebsite": 102,
+      "autotrader": 101,
+      "sanity": 101,
+      "onWebsite": 101,
       "hiddenFromWebsite": 0,
       "match": true,
       "diff": 0,
