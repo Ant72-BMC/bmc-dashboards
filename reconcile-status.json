@@ -1,39 +1,35 @@
 {
-  "timestamp": "2026-12-04T17:00:01.793Z",
+  "timestamp": "2026-12-05T09:00:03.034Z",
   "ok": true,
   "match": false,
-  "autotraderTotal": 436,
-  "sanityTotal": 455,
-  "onWebsiteTotal": 419,
-  "hiddenFromWebsiteTotal": 36,
+  "autotraderTotal": 444,
+  "sanityTotal": 453,
+  "onWebsiteTotal": 423,
+  "hiddenFromWebsiteTotal": 30,
   "byAdvertiser": {
     "833349": {
       "location": "Brooke",
-      "autotrader": 322,
-      "sanity": 333,
-      "onWebsite": 303,
+      "autotrader": 321,
+      "sanity": 330,
+      "onWebsite": 300,
       "hiddenFromWebsite": 30,
       "match": false,
-      "diff": 11,
+      "diff": 9,
       "onlyInSanity": [
         "AF19ECY",
         "BX21ZPG",
         "BX22UTL",
         "CU22KYO",
         "KK19GUG",
-        "KM22GWL",
-        "KO21LFL",
         "KP72MFN",
         "KR20SXN",
         "KT71FLE",
         "LV23MOU",
-        "MD14JCX",
-        "NY23EVL"
+        "MD14JCX"
       ],
       "onlyInSanityTruncated": false,
       "onlyInAutotrader": [
-        "L121AGO",
-        "LN18PRV"
+        "L121AGO"
       ],
       "onlyInAutotraderTruncated": false
     },
@@ -52,22 +48,13 @@
     },
     "10052152": {
       "location": "Swainsthorpe",
-      "autotrader": 10,
-      "sanity": 18,
-      "onWebsite": 12,
-      "hiddenFromWebsite": 6,
-      "match": false,
-      "diff": 8,
-      "onlyInSanity": [
-        "BX21ZPG",
-        "CU22KYO",
-        "KK19GUG",
-        "KM22GWL",
-        "KO21LFL",
-        "KP72MFN",
-        "LV23MOU",
-        "NY23EVL"
-      ],
+      "autotrader": 19,
+      "sanity": 19,
+      "onWebsite": 19,
+      "hiddenFromWebsite": 0,
+      "match": true,
+      "diff": 0,
+      "onlyInSanity": [],
       "onlyInSanityTruncated": false,
       "onlyInAutotrader": [],
       "onlyInAutotraderTruncated": false
