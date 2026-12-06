@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Fuel Finder",
-  "checkedAt": "2026-12-06T01:31:21.153Z",
-  "changedAt": "2026-12-06T01:31:21.153Z",
+  "checkedAt": "2026-12-06T02:30:34.367Z",
+  "changedAt": "2026-12-06T02:30:34.367Z",
   "sites": [
     {
       "key": "brooke-garage",
@@ -18,10 +18,10 @@
       "phone": "01508 550241",
       "radiusMiles": 10,
       "own": {
-        "unleaded": 145.9,
-        "diesel": 181.9,
-        "premiumUnleaded": 156.9,
-        "lastUpdated": "2026-12-05T06:52:56.000Z"
+        "unleaded": null,
+        "diesel": null,
+        "premiumUnleaded": null,
+        "lastUpdated": null
       },
       "competitors": [
         {
@@ -38,11 +38,11 @@
           "miles": 2.6,
           "supermarket": false,
           "role": "direct",
-          "found": true,
-          "unleaded": 149.9,
-          "diesel": 183.9,
-          "premiumUnleaded": 161.9,
-          "lastUpdated": "2026-12-02T09:39:57.327Z"
+          "found": false,
+          "unleaded": null,
+          "diesel": null,
+          "premiumUnleaded": null,
+          "lastUpdated": null
         },
         {
           "nodeId": "795fc4e49ca36fdea8146dbd7be98b95412f4dfcd9a8c77c2a5fd4e1c3779543",
@@ -57,11 +57,11 @@
           "miles": 5.3,
           "supermarket": true,
           "role": "direct",
-          "found": true,
-          "unleaded": 146.9,
-          "diesel": 183.9,
-          "premiumUnleaded": 156.9,
-          "lastUpdated": "2026-12-04T16:29:57.013Z"
+          "found": false,
+          "unleaded": null,
+          "diesel": null,
+          "premiumUnleaded": null,
+          "lastUpdated": null
         },
         {
           "nodeId": "a082bec907ca589d877f3d62626e9e630f8cbd94c7326c9a2e6bd97ff30f7853",
@@ -76,11 +76,11 @@
           "miles": 5.6,
           "supermarket": false,
           "role": "direct",
-          "found": true,
-          "unleaded": 148.9,
-          "diesel": 184.9,
-          "premiumUnleaded": 175.9,
-          "lastUpdated": "2026-12-05T14:15:14.000Z"
+          "found": false,
+          "unleaded": null,
+          "diesel": null,
+          "premiumUnleaded": null,
+          "lastUpdated": null
         },
         {
           "nodeId": "e718d546c14d35bafc3c12b50fef7186e4f4752495164553663ae07ddd55040d",
@@ -94,11 +94,11 @@
           "miles": 5.6,
           "supermarket": true,
           "role": "direct",
-          "found": true,
-          "unleaded": 145.7,
-          "diesel": 182.7,
+          "found": false,
+          "unleaded": null,
+          "diesel": null,
           "premiumUnleaded": null,
-          "lastUpdated": "2026-12-03T17:40:27.000Z"
+          "lastUpdated": null
         },
         {
           "nodeId": "8e436da1d04a4fe80dc9e3a547fa70ed8f006b7ad6710ac71a27f625c2ad5ceb",
@@ -113,11 +113,11 @@
           "miles": 5.8,
           "supermarket": false,
           "role": "direct",
-          "found": true,
-          "unleaded": 148.9,
-          "diesel": 184.9,
-          "premiumUnleaded": 175.9,
-          "lastUpdated": "2026-12-05T14:20:18.000Z"
+          "found": false,
+          "unleaded": null,
+          "diesel": null,
+          "premiumUnleaded": null,
+          "lastUpdated": null
         },
         {
           "nodeId": "7e54b71d4fc9e3cd9d0f87e6ff69184eb7001a3de05c085565c92028a6f368ef",
@@ -133,11 +133,11 @@
           "miles": 5.8,
           "supermarket": false,
           "role": "direct",
-          "found": true,
-          "unleaded": 152.9,
-          "diesel": 186.9,
-          "premiumUnleaded": 185.9,
-          "lastUpdated": "2026-12-04T15:51:56.000Z"
+          "found": false,
+          "unleaded": null,
+          "diesel": null,
+          "premiumUnleaded": null,
+          "lastUpdated": null
         },
         {
           "nodeId": "1d9c183ad31040585e1513e1b76d5a65f5fd3a9431f3b977e7c1672cddee9ccb",
@@ -152,11 +152,11 @@
           "miles": 6,
           "supermarket": false,
           "role": "direct",
-          "found": true,
-          "unleaded": 149.9,
-          "diesel": 184.9,
-          "premiumUnleaded": 179.9,
-          "lastUpdated": "2026-12-03T12:50:03.000Z"
+          "found": false,
+          "unleaded": null,
+          "diesel": null,
+          "premiumUnleaded": null,
+          "lastUpdated": null
         },
         {
           "nodeId": "b2b99cc5942e1d768c817dfe9906b7953cad11dad6950110bd3cdf2b1e96bbfe",
@@ -170,11 +170,11 @@
           "miles": 6.1,
           "supermarket": true,
           "role": "direct",
-          "found": true,
-          "unleaded": 148.9,
-          "diesel": 182.9,
-          "premiumUnleaded": 160.9,
-          "lastUpdated": "2026-12-04T06:10:41.000Z"
+          "found": false,
+          "unleaded": null,
+          "diesel": null,
+          "premiumUnleaded": null,
+          "lastUpdated": null
         },
         {
           "nodeId": "9413600ac2534b2d02b6927a2b8edafc482b6d5add45b8bd8c6f15a672373911",
@@ -189,11 +189,11 @@
           "miles": 6.2,
           "supermarket": true,
           "role": "direct",
-          "found": true,
-          "unleaded": 144.9,
-          "diesel": 181.9,
-          "premiumUnleaded": 165.9,
-          "lastUpdated": "2026-12-05T14:14:16.000Z"
+          "found": false,
+          "unleaded": null,
+          "diesel": null,
+          "premiumUnleaded": null,
+          "lastUpdated": null
         },
         {
           "nodeId": "ed341c6c89e1896b15fc7cefd913a381e4c833488cac0115910411cb7d1b4688",
@@ -207,11 +207,11 @@
           "miles": 6.3,
           "supermarket": true,
           "role": "direct",
-          "found": true,
-          "unleaded": 145.9,
-          "diesel": 182.9,
-          "premiumUnleaded": 157.9,
-          "lastUpdated": "2026-12-05T05:58:00.000Z"
+          "found": false,
+          "unleaded": null,
+          "diesel": null,
+          "premiumUnleaded": null,
+          "lastUpdated": null
         },
         {
           "nodeId": "fd07fad71453cf5a6827fc43c377e7991cc6c6f0b5d0b9994dce580f32626c26",
@@ -226,11 +226,11 @@
           "miles": 6.7,
           "supermarket": false,
           "role": "direct",
-          "found": true,
-          "unleaded": 150.9,
-          "diesel": 187.9,
-          "premiumUnleaded": 179.9,
-          "lastUpdated": "2026-12-05T15:44:04.000Z"
+          "found": false,
+          "unleaded": null,
+          "diesel": null,
+          "premiumUnleaded": null,
+          "lastUpdated": null
         },
         {
           "nodeId": "e88be1df777d3a4ae04edc3827f6f9ab83fb01a24a4f53506cda06fdfebc7ba0",
@@ -245,11 +245,11 @@
           "miles": 6.7,
           "supermarket": true,
           "role": "direct",
-          "found": true,
-          "unleaded": 144.9,
-          "diesel": 178.9,
-          "premiumUnleaded": 160.9,
-          "lastUpdated": "2026-12-04T09:50:46.000Z"
+          "found": false,
+          "unleaded": null,
+          "diesel": null,
+          "premiumUnleaded": null,
+          "lastUpdated": null
         },
         {
           "nodeId": "3a84eeda3951eed9a28fca74be208b8dcfeb591df0429087e5af73ab55982432",
@@ -264,11 +264,11 @@
           "miles": 6.8,
           "supermarket": false,
           "role": "direct",
-          "found": true,
-          "unleaded": 151.9,
-          "diesel": 184.9,
-          "premiumUnleaded": 175.9,
-          "lastUpdated": "2026-12-04T12:09:22.000Z"
+          "found": false,
+          "unleaded": null,
+          "diesel": null,
+          "premiumUnleaded": null,
+          "lastUpdated": null
         },
         {
           "nodeId": "536e7657ccc01318e5a2e6a540247df774cd58c9be3a6a91ca887e6f84d9c244",
@@ -284,11 +284,11 @@
           "miles": 6.8,
           "supermarket": false,
           "role": "direct",
-          "found": true,
-          "unleaded": 159.5,
-          "diesel": 191.1,
-          "premiumUnleaded": 175,
-          "lastUpdated": "2026-12-02T11:24:13.000Z"
+          "found": false,
+          "unleaded": null,
+          "diesel": null,
+          "premiumUnleaded": null,
+          "lastUpdated": null
         },
         {
           "nodeId": "04dbf02f9ac114bfc8e89e96f7172b5b87a5b58f3d8dfed947ac242be4e741f5",
@@ -304,11 +304,11 @@
           "miles": 7,
           "supermarket": true,
           "role": "direct",
-          "found": true,
-          "unleaded": 146.9,
-          "diesel": 180.9,
-          "premiumUnleaded": 164.9,
-          "lastUpdated": "2026-12-05T23:01:01.000Z"
+          "found": false,
+          "unleaded": null,
+          "diesel": null,
+          "premiumUnleaded": null,
+          "lastUpdated": null
         },
         {
           "nodeId": "0687d5320b931821d20be87679773dda76e009d9fa88aea1661c6401d1c430db",
@@ -322,11 +322,11 @@
           "miles": 7.2,
           "supermarket": true,
           "role": "direct",
-          "found": true,
-          "unleaded": 152.9,
-          "diesel": 184.9,
-          "premiumUnleaded": 164.9,
-          "lastUpdated": "2026-12-05T00:26:33.908Z"
+          "found": false,
+          "unleaded": null,
+          "diesel": null,
+          "premiumUnleaded": null,
+          "lastUpdated": null
         },
         {
           "nodeId": "048856cd1dff44eaca3cc04ef14d7f14e74a60054135eef278d33b088dbbfd77",
@@ -341,11 +341,11 @@
           "miles": 7.2,
           "supermarket": false,
           "role": "direct",
-          "found": true,
-          "unleaded": 151.9,
-          "diesel": 184.9,
-          "premiumUnleaded": 175.9,
-          "lastUpdated": "2026-12-02T14:56:03.000Z"
+          "found": false,
+          "unleaded": null,
+          "diesel": null,
+          "premiumUnleaded": null,
+          "lastUpdated": null
         },
         {
           "nodeId": "cfd6698944cf2fe3f95e079a2301ff12a1668c804e05af28de1f1f66467f16bd",
@@ -360,11 +360,11 @@
           "miles": 7.5,
           "supermarket": false,
           "role": "direct",
-          "found": true,
-          "unleaded": 149.9,
-          "diesel": 186.9,
-          "premiumUnleaded": 174.9,
-          "lastUpdated": "2026-12-05T09:47:03.000Z"
+          "found": false,
+          "unleaded": null,
+          "diesel": null,
+          "premiumUnleaded": null,
+          "lastUpdated": null
         },
         {
           "nodeId": "b568fa532e2cac4b9cbd15a3942f2e7109eeb1f4af2e2542b45d4fe2a1aeda7a",
@@ -379,11 +379,11 @@
           "miles": 7.7,
           "supermarket": false,
           "role": "direct",
-          "found": true,
-          "unleaded": 151.9,
-          "diesel": 184.9,
-          "premiumUnleaded": 172.9,
-          "lastUpdated": "2026-12-04T12:45:01.000Z"
+          "found": false,
+          "unleaded": null,
+          "diesel": null,
+          "premiumUnleaded": null,
+          "lastUpdated": null
         },
         {
           "nodeId": "bdc5697fd7922eb4f036ba6933219a10aa875ff36a238b8ab7c0b956c1ebfd6a",
@@ -398,11 +398,11 @@
           "miles": 7.9,
           "supermarket": true,
           "role": "direct",
-          "found": true,
-          "unleaded": 146.9,
-          "diesel": 183.9,
-          "premiumUnleaded": 156.9,
-          "lastUpdated": "2026-12-04T14:45:09.183Z"
+          "found": false,
+          "unleaded": null,
+          "diesel": null,
+          "premiumUnleaded": null,
+          "lastUpdated": null
         },
         {
           "nodeId": "c317976db9d4b99ec0d9f1fa26388c310f9bd78a4406271d998c49c28cfb863b",
@@ -417,11 +417,11 @@
           "miles": 8.1,
           "supermarket": false,
           "role": "direct",
-          "found": true,
-          "unleaded": 152.9,
-          "diesel": 184.9,
-          "premiumUnleaded": 175.9,
-          "lastUpdated": "2026-12-05T14:13:12.000Z"
+          "found": false,
+          "unleaded": null,
+          "diesel": null,
+          "premiumUnleaded": null,
+          "lastUpdated": null
         },
         {
           "nodeId": "1e0cda47058e422fef06ed34f513aa4e4608e893449149cb8576881bc2c1ac34",
@@ -436,11 +436,11 @@
           "miles": 8.3,
           "supermarket": true,
           "role": "direct",
-          "found": true,
-          "unleaded": 148.9,
-          "diesel": 183.9,
-          "premiumUnleaded": 159.9,
-          "lastUpdated": "2026-12-04T16:29:57.005Z"
+          "found": false,
+          "unleaded": null,
+          "diesel": null,
+          "premiumUnleaded": null,
+          "lastUpdated": null
         },
         {
           "nodeId": "d0c26f4feaf419fcd0e3c07846737ab53b33a90b5105e553d683b4c072cf3ce8",
@@ -456,11 +456,11 @@
           "miles": 8.6,
           "supermarket": false,
           "role": "direct",
-          "found": true,
-          "unleaded": 146.7,
-          "diesel": 179.7,
-          "premiumUnleaded": 156.7,
-          "lastUpdated": "2026-12-01T19:59:39.000Z"
+          "found": false,
+          "unleaded": null,
+          "diesel": null,
+          "premiumUnleaded": null,
+          "lastUpdated": null
         },
         {
           "nodeId": "a0c2787bcbee40249bf506dfa254c426e5365218e4f1454dee556b54c1bfaf97",
@@ -475,11 +475,11 @@
           "miles": 8.7,
           "supermarket": false,
           "role": "direct",
-          "found": true,
-          "unleaded": 149.9,
-          "diesel": 186.9,
-          "premiumUnleaded": 179.9,
-          "lastUpdated": "2026-12-03T12:37:29.000Z"
+          "found": false,
+          "unleaded": null,
+          "diesel": null,
+          "premiumUnleaded": null,
+          "lastUpdated": null
         },
         {
           "nodeId": "3ec68782dadfdf32cb5bc7d5f06cd4b2f01276d09553bcb6573c8a8c9e6f9351",
@@ -494,11 +494,11 @@
           "miles": 8.8,
           "supermarket": false,
           "role": "direct",
-          "found": true,
-          "unleaded": 151.9,
-          "diesel": 184.9,
-          "premiumUnleaded": 175.9,
-          "lastUpdated": "2026-12-04T12:11:02.000Z"
+          "found": false,
+          "unleaded": null,
+          "diesel": null,
+          "premiumUnleaded": null,
+          "lastUpdated": null
         },
         {
           "nodeId": "ccfb60753197614dcdc4eca32b7125a53e846dc4b10788cf51c5508a89b4efe3",
@@ -512,11 +512,11 @@
           "miles": 8.8,
           "supermarket": false,
           "role": "direct",
-          "found": true,
-          "unleaded": 153.9,
-          "diesel": 186.9,
-          "premiumUnleaded": 172.9,
-          "lastUpdated": "2026-12-03T16:55:06.000Z"
+          "found": false,
+          "unleaded": null,
+          "diesel": null,
+          "premiumUnleaded": null,
+          "lastUpdated": null
         },
         {
           "nodeId": "60c0b8586b396f86bbbe0d8d9804026bf3291f479b7ae65d6e1d6696f7738838",
@@ -530,11 +530,11 @@
           "miles": 8.9,
           "supermarket": true,
           "role": "direct",
-          "found": true,
-          "unleaded": 147.7,
-          "diesel": 183.7,
+          "found": false,
+          "unleaded": null,
+          "diesel": null,
           "premiumUnleaded": null,
-          "lastUpdated": "2026-12-01T17:13:35.000Z"
+          "lastUpdated": null
         },
         {
           "nodeId": "10db311a51182bd42771ad326b1d2f930265a24c6f8bbab5698fde99f0cf64eb",
@@ -549,11 +549,11 @@
           "miles": 8.9,
           "supermarket": false,
           "role": "direct",
-          "found": true,
-          "unleaded": 149.9,
-          "diesel": 186.9,
-          "premiumUnleaded": 175.9,
-          "lastUpdated": "2026-12-05T14:12:16.000Z"
+          "found": false,
+          "unleaded": null,
+          "diesel": null,
+          "premiumUnleaded": null,
+          "lastUpdated": null
         },
         {
           "nodeId": "32c0cae9f7bdf46f21d10411158d3be533d82bd067c20c8888a6124f396856ef",
@@ -568,11 +568,11 @@
           "miles": 9.5,
           "supermarket": false,
           "role": "direct",
-          "found": true,
-          "unleaded": 151.9,
-          "diesel": 186.9,
-          "premiumUnleaded": 171.9,
-          "lastUpdated": "2026-12-05T09:30:36.000Z"
+          "found": false,
+          "unleaded": null,
+          "diesel": null,
+          "premiumUnleaded": null,
+          "lastUpdated": null
         },
         {
           "nodeId": "53b28468e07172ef5def62f64cc642dfcb3f73794df1d6078bd45230b45c718a",
@@ -590,11 +590,11 @@
           "ignore": [
             "premiumUnleaded"
           ],
-          "found": true,
-          "unleaded": 153.9,
-          "diesel": 187.9,
+          "found": false,
+          "unleaded": null,
+          "diesel": null,
           "premiumUnleaded": null,
-          "lastUpdated": "2026-12-02T14:49:13.000Z"
+          "lastUpdated": null
         },
         {
           "nodeId": "e44701c4606125946ba3e910d7d4f37743c8e70651d5f221dc33516714063701",
@@ -609,11 +609,11 @@
           "miles": 9.8,
           "supermarket": false,
           "role": "direct",
-          "found": true,
-          "unleaded": 149.9,
-          "diesel": 186.9,
-          "premiumUnleaded": 165.9,
-          "lastUpdated": "2026-12-04T15:53:32.000Z"
+          "found": false,
+          "unleaded": null,
+          "diesel": null,
+          "premiumUnleaded": null,
+          "lastUpdated": null
         },
         {
           "nodeId": "127544094681fa89a9dce0a4d20a345e6151e53d89acb49555b6aec6ccd7da24",
@@ -628,44 +628,40 @@
           "miles": 10,
           "supermarket": true,
           "role": "direct",
-          "found": true,
-          "unleaded": 148.9,
-          "diesel": 184.9,
-          "premiumUnleaded": 165.9,
-          "lastUpdated": "2026-12-05T14:27:24.000Z"
+          "found": false,
+          "unleaded": null,
+          "diesel": null,
+          "premiumUnleaded": null,
+          "lastUpdated": null
         }
       ],
       "stats": {
         "unleaded": {
-          "ours": 145.9,
-          "cheapest": 144.9,
-          "cheapestLabel": "Morrisons Albion Way",
-          "average": 149.9,
-          "rank": 4,
-          "of": 33,
+          "ours": null,
+          "cheapest": null,
+          "cheapestLabel": null,
+          "average": null,
+          "rank": null,
+          "of": 0,
           "excluded": []
         },
         "diesel": {
-          "ours": 181.9,
-          "cheapest": 178.9,
-          "cheapestLabel": "Jet Castle Service Station",
-          "average": 184.8,
-          "rank": 4,
-          "of": 33,
+          "ours": null,
+          "cheapest": null,
+          "cheapestLabel": null,
+          "average": null,
+          "rank": null,
+          "of": 0,
           "excluded": []
         },
         "premiumUnleaded": {
-          "ours": 156.9,
-          "cheapest": 157.9,
-          "cheapestLabel": "Sainsbury's Queens Road",
-          "average": 171.3,
-          "rank": 1,
-          "of": 27,
-          "excluded": [
-            "Tesco Harford Bridge",
-            "Tesco Earlham Road Express",
-            "Harvest Energy (Progress Fuels)"
-          ]
+          "ours": null,
+          "cheapest": null,
+          "cheapestLabel": null,
+          "average": null,
+          "rank": null,
+          "of": 0,
+          "excluded": []
         }
       }
     }
@@ -1197,19 +1193,19 @@
       {
         "date": "2026-12-06",
         "unleaded": {
-          "ours": 145.9,
-          "cheapest": 144.9,
-          "average": 149.9
+          "ours": null,
+          "cheapest": null,
+          "average": null
         },
         "diesel": {
-          "ours": 181.9,
-          "cheapest": 178.9,
-          "average": 184.8
+          "ours": null,
+          "cheapest": null,
+          "average": null
         },
         "premiumUnleaded": {
-          "ours": 156.9,
-          "cheapest": 157.9,
-          "average": 171.3
+          "ours": null,
+          "cheapest": null,
+          "average": null
         }
       }
     ]
