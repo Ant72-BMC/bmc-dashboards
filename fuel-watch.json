@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Fuel Finder",
-  "checkedAt": "2026-12-07T08:31:16.942Z",
-  "changedAt": "2026-12-07T08:31:16.942Z",
+  "checkedAt": "2026-12-07T13:31:32.216Z",
+  "changedAt": "2026-12-07T13:31:32.216Z",
   "sites": [
     {
       "key": "brooke-garage",
@@ -228,9 +228,9 @@
           "role": "direct",
           "found": true,
           "unleaded": 150.9,
-          "diesel": 187.9,
+          "diesel": 186.9,
           "premiumUnleaded": 179.9,
-          "lastUpdated": "2026-12-05T15:44:04.000Z"
+          "lastUpdated": "2026-12-07T11:31:04.000Z"
         },
         {
           "nodeId": "e88be1df777d3a4ae04edc3827f6f9ab83fb01a24a4f53506cda06fdfebc7ba0",
@@ -569,10 +569,10 @@
           "supermarket": false,
           "role": "direct",
           "found": true,
-          "unleaded": 151.9,
-          "diesel": 186.9,
-          "premiumUnleaded": 171.9,
-          "lastUpdated": "2026-12-05T09:30:36.000Z"
+          "unleaded": 150.9,
+          "diesel": 185.9,
+          "premiumUnleaded": 170.9,
+          "lastUpdated": "2026-12-07T10:26:42.000Z"
         },
         {
           "nodeId": "53b28468e07172ef5def62f64cc642dfcb3f73794df1d6078bd45230b45c718a",
@@ -640,7 +640,7 @@
           "ours": 145.9,
           "cheapest": 143.9,
           "cheapestLabel": "Jet Castle Service Station",
-          "average": 149.6,
+          "average": 149.5,
           "rank": 4,
           "of": 33,
           "excluded": []
@@ -649,21 +649,19 @@
           "ours": 181.9,
           "cheapest": 178.9,
           "cheapestLabel": "Jet Castle Service Station",
-          "average": 184.5,
+          "average": 184.4,
           "rank": 6,
           "of": 33,
           "excluded": []
         },
         "premiumUnleaded": {
           "ours": 156.9,
-          "cheapest": 156.9,
-          "cheapestLabel": "Tesco Harford Bridge",
-          "average": 169.7,
-          "rank": 1,
-          "of": 29,
-          "excluded": [
-            "Harvest Energy (Progress Fuels)"
-          ]
+          "cheapest": 156.7,
+          "cheapestLabel": "Harvest Energy (Progress Fuels)",
+          "average": 169.2,
+          "rank": 2,
+          "of": 30,
+          "excluded": []
         }
       }
     }
@@ -1197,17 +1195,17 @@
         "unleaded": {
           "ours": 145.9,
           "cheapest": 143.9,
-          "average": 149.6
+          "average": 149.5
         },
         "diesel": {
           "ours": 181.9,
           "cheapest": 178.9,
-          "average": 184.5
+          "average": 184.4
         },
         "premiumUnleaded": {
           "ours": 156.9,
-          "cheapest": 156.9,
-          "average": 169.7
+          "cheapest": 156.7,
+          "average": 169.2
         }
       }
     ]
