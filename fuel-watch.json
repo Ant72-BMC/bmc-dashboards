@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Fuel Finder",
-  "checkedAt": "2026-12-07T05:31:11.283Z",
-  "changedAt": "2026-12-07T05:31:11.283Z",
+  "checkedAt": "2026-12-07T08:31:16.942Z",
+  "changedAt": "2026-12-07T08:31:16.942Z",
   "sites": [
     {
       "key": "brooke-garage",
@@ -171,10 +171,10 @@
           "supermarket": true,
           "role": "direct",
           "found": true,
-          "unleaded": 147.9,
-          "diesel": 182.9,
-          "premiumUnleaded": 159.9,
-          "lastUpdated": "2026-12-06T07:39:28.000Z"
+          "unleaded": 146.9,
+          "diesel": 181.9,
+          "premiumUnleaded": 158.9,
+          "lastUpdated": "2026-12-07T06:05:25.000Z"
         },
         {
           "nodeId": "9413600ac2534b2d02b6927a2b8edafc482b6d5add45b8bd8c6f15a672373911",
@@ -209,9 +209,9 @@
           "role": "direct",
           "found": true,
           "unleaded": 145.9,
-          "diesel": 182.9,
+          "diesel": 180.9,
           "premiumUnleaded": 157.9,
-          "lastUpdated": "2026-12-05T05:58:00.000Z"
+          "lastUpdated": "2026-12-07T05:53:02.000Z"
         },
         {
           "nodeId": "fd07fad71453cf5a6827fc43c377e7991cc6c6f0b5d0b9994dce580f32626c26",
@@ -649,8 +649,8 @@
           "ours": 181.9,
           "cheapest": 178.9,
           "cheapestLabel": "Jet Castle Service Station",
-          "average": 184.6,
-          "rank": 5,
+          "average": 184.5,
+          "rank": 6,
           "of": 33,
           "excluded": []
         },
@@ -658,7 +658,7 @@
           "ours": 156.9,
           "cheapest": 156.9,
           "cheapestLabel": "Tesco Harford Bridge",
-          "average": 169.8,
+          "average": 169.7,
           "rank": 1,
           "of": 29,
           "excluded": [
@@ -1202,12 +1202,12 @@
         "diesel": {
           "ours": 181.9,
           "cheapest": 178.9,
-          "average": 184.6
+          "average": 184.5
         },
         "premiumUnleaded": {
           "ours": 156.9,
           "cheapest": 156.9,
-          "average": 169.8
+          "average": 169.7
         }
       }
     ]
