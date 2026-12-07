@@ -1,24 +1,25 @@
 {
-  "timestamp": "2026-12-06T17:00:02.851Z",
+  "timestamp": "2026-12-07T09:00:02.730Z",
   "ok": true,
   "match": false,
-  "autotraderTotal": 442,
+  "autotraderTotal": 443,
   "sanityTotal": 441,
-  "onWebsiteTotal": 412,
-  "hiddenFromWebsiteTotal": 29,
+  "onWebsiteTotal": 411,
+  "hiddenFromWebsiteTotal": 30,
   "byAdvertiser": {
     "833349": {
       "location": "Brooke",
-      "autotrader": 322,
+      "autotrader": 323,
       "sanity": 321,
-      "onWebsite": 292,
-      "hiddenFromWebsite": 29,
+      "onWebsite": 291,
+      "hiddenFromWebsite": 30,
       "match": false,
-      "diff": -1,
+      "diff": -2,
       "onlyInSanity": [],
       "onlyInSanityTruncated": false,
       "onlyInAutotrader": [
-        "L121AGO"
+        "EU67VXN",
+        "YR68WJF"
       ],
       "onlyInAutotraderTruncated": false
     },
