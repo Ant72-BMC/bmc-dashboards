@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Fuel Finder",
-  "checkedAt": "2026-12-07T20:31:21.818Z",
-  "changedAt": "2026-12-07T20:31:21.818Z",
+  "checkedAt": "2026-12-08T07:31:13.040Z",
+  "changedAt": "2026-12-08T07:31:13.040Z",
   "sites": [
     {
       "key": "brooke-garage",
@@ -246,10 +246,10 @@
           "supermarket": true,
           "role": "direct",
           "found": true,
-          "unleaded": 143.9,
-          "diesel": 178.9,
+          "unleaded": 142.9,
+          "diesel": 177.9,
           "premiumUnleaded": 160.9,
-          "lastUpdated": "2026-12-06T17:20:26.000Z"
+          "lastUpdated": "2026-12-08T07:26:39.000Z"
         },
         {
           "nodeId": "3a84eeda3951eed9a28fca74be208b8dcfeb591df0429087e5af73ab55982432",
@@ -323,10 +323,10 @@
           "supermarket": true,
           "role": "direct",
           "found": true,
-          "unleaded": 152.9,
+          "unleaded": 148.9,
           "diesel": 184.9,
-          "premiumUnleaded": 164.9,
-          "lastUpdated": "2026-12-05T00:26:33.908Z"
+          "premiumUnleaded": 160.9,
+          "lastUpdated": "2026-12-08T00:26:30.579Z"
         },
         {
           "nodeId": "048856cd1dff44eaca3cc04ef14d7f14e74a60054135eef278d33b088dbbfd77",
@@ -638,17 +638,17 @@
       "stats": {
         "unleaded": {
           "ours": 145.9,
-          "cheapest": 143.9,
-          "cheapestLabel": "Morrisons Albion Way",
-          "average": 148.9,
+          "cheapest": 142.9,
+          "cheapestLabel": "Jet Castle Service Station",
+          "average": 148.7,
           "rank": 6,
           "of": 33,
           "excluded": []
         },
         "diesel": {
           "ours": 181.9,
-          "cheapest": 178.9,
-          "cheapestLabel": "Morrisons Albion Way",
+          "cheapest": 177.9,
+          "cheapestLabel": "Jet Castle Service Station",
           "average": 183.9,
           "rank": 8,
           "of": 33,
@@ -658,7 +658,7 @@
           "ours": 156.9,
           "cheapest": 154.9,
           "cheapestLabel": "Tesco Harford Bridge",
-          "average": 168.2,
+          "average": 168,
           "rank": 4,
           "of": 29,
           "excluded": [
@@ -670,24 +670,6 @@
   ],
   "history": {
     "brooke-garage": [
-      {
-        "date": "2026-11-07",
-        "unleaded": {
-          "ours": 165.9,
-          "cheapest": 164.5,
-          "average": 169.1
-        },
-        "diesel": {
-          "ours": 198.9,
-          "cheapest": 194.7,
-          "average": 198.3
-        },
-        "premiumUnleaded": {
-          "ours": 178.9,
-          "cheapest": 177.7,
-          "average": 187.6
-        }
-      },
       {
         "date": "2026-11-08",
         "unleaded": {
@@ -1208,6 +1190,24 @@
           "ours": 156.9,
           "cheapest": 154.9,
           "average": 168.2
+        }
+      },
+      {
+        "date": "2026-12-08",
+        "unleaded": {
+          "ours": 145.9,
+          "cheapest": 142.9,
+          "average": 148.7
+        },
+        "diesel": {
+          "ours": 181.9,
+          "cheapest": 177.9,
+          "average": 183.9
+        },
+        "premiumUnleaded": {
+          "ours": 156.9,
+          "cheapest": 154.9,
+          "average": 168
         }
       }
     ]
