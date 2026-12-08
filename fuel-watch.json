@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Fuel Finder",
-  "checkedAt": "2026-12-08T15:31:29.660Z",
-  "changedAt": "2026-12-08T15:31:29.660Z",
+  "checkedAt": "2026-12-08T17:31:22.018Z",
+  "changedAt": "2026-12-08T17:31:22.018Z",
   "sites": [
     {
       "key": "brooke-garage",
@@ -95,10 +95,10 @@
           "supermarket": true,
           "role": "direct",
           "found": true,
-          "unleaded": 144.7,
-          "diesel": 179.7,
+          "unleaded": 143.7,
+          "diesel": 178.7,
           "premiumUnleaded": null,
-          "lastUpdated": "2026-12-07T14:24:28.000Z"
+          "lastUpdated": "2026-12-08T16:52:17.000Z"
         },
         {
           "nodeId": "8e436da1d04a4fe80dc9e3a547fa70ed8f006b7ad6710ac71a27f625c2ad5ceb",
@@ -459,8 +459,8 @@
           "found": true,
           "unleaded": 144.7,
           "diesel": 179.7,
-          "premiumUnleaded": 156.7,
-          "lastUpdated": "2026-12-08T14:24:48.000Z"
+          "premiumUnleaded": 154.7,
+          "lastUpdated": "2026-12-08T17:03:00.000Z"
         },
         {
           "nodeId": "a0c2787bcbee40249bf506dfa254c426e5365218e4f1454dee556b54c1bfaf97",
@@ -513,10 +513,10 @@
           "supermarket": false,
           "role": "direct",
           "found": true,
-          "unleaded": 151.9,
+          "unleaded": 149.9,
           "diesel": 184.9,
-          "premiumUnleaded": 170.9,
-          "lastUpdated": "2026-12-07T18:16:07.000Z"
+          "premiumUnleaded": 168.9,
+          "lastUpdated": "2026-12-08T16:56:11.000Z"
         },
         {
           "nodeId": "60c0b8586b396f86bbbe0d8d9804026bf3291f479b7ae65d6e1d6696f7738838",
@@ -531,10 +531,10 @@
           "supermarket": true,
           "role": "direct",
           "found": true,
-          "unleaded": 146.7,
-          "diesel": 183.7,
+          "unleaded": 144.7,
+          "diesel": 179.7,
           "premiumUnleaded": null,
-          "lastUpdated": "2026-12-07T14:27:34.000Z"
+          "lastUpdated": "2026-12-08T16:40:22.000Z"
         },
         {
           "nodeId": "10db311a51182bd42771ad326b1d2f930265a24c6f8bbab5698fde99f0cf64eb",
@@ -630,9 +630,9 @@
           "role": "direct",
           "found": true,
           "unleaded": 147.9,
-          "diesel": 184.9,
+          "diesel": 183.9,
           "premiumUnleaded": 165.9,
-          "lastUpdated": "2026-12-07T15:19:25.000Z"
+          "lastUpdated": "2026-12-08T15:29:55.000Z"
         }
       ],
       "stats": {
@@ -640,8 +640,8 @@
           "ours": 145.9,
           "cheapest": 142.9,
           "cheapestLabel": "Jet Castle Service Station",
-          "average": 148.3,
-          "rank": 7,
+          "average": 148.2,
+          "rank": 8,
           "of": 33,
           "excluded": []
         },
@@ -649,8 +649,8 @@
           "ours": 181.9,
           "cheapest": 177.9,
           "cheapestLabel": "Jet Castle Service Station",
-          "average": 183.4,
-          "rank": 8,
+          "average": 183.2,
+          "rank": 9,
           "of": 33,
           "excluded": []
         },
@@ -658,11 +658,12 @@
           "ours": 156.9,
           "cheapest": 154.9,
           "cheapestLabel": "Tesco Harford Bridge",
-          "average": 168,
-          "rank": 4,
-          "of": 29,
+          "average": 168.3,
+          "rank": 3,
+          "of": 28,
           "excluded": [
-            "Shell Hales"
+            "Shell Hales",
+            "Harvest Energy (Progress Fuels)"
           ]
         }
       }
@@ -1197,17 +1198,17 @@
         "unleaded": {
           "ours": 145.9,
           "cheapest": 142.9,
-          "average": 148.3
+          "average": 148.2
         },
         "diesel": {
           "ours": 181.9,
           "cheapest": 177.9,
-          "average": 183.4
+          "average": 183.2
         },
         "premiumUnleaded": {
           "ours": 156.9,
           "cheapest": 154.9,
-          "average": 168
+          "average": 168.3
         }
       }
     ]
