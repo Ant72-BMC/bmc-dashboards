@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Fuel Finder",
-  "checkedAt": "2026-12-08T17:31:22.018Z",
-  "changedAt": "2026-12-08T17:31:22.018Z",
+  "checkedAt": "2026-12-09T01:30:58.541Z",
+  "changedAt": "2026-12-09T01:30:58.541Z",
   "sites": [
     {
       "key": "brooke-garage",
@@ -40,9 +40,9 @@
           "role": "direct",
           "found": true,
           "unleaded": 147.9,
-          "diesel": 181.9,
+          "diesel": 179.9,
           "premiumUnleaded": 159.9,
-          "lastUpdated": "2026-12-06T08:40:55.121Z"
+          "lastUpdated": "2026-12-08T20:54:55.294Z"
         },
         {
           "nodeId": "795fc4e49ca36fdea8146dbd7be98b95412f4dfcd9a8c77c2a5fd4e1c3779543",
@@ -457,10 +457,10 @@
           "supermarket": false,
           "role": "direct",
           "found": true,
-          "unleaded": 144.7,
+          "unleaded": 143.7,
           "diesel": 179.7,
           "premiumUnleaded": 154.7,
-          "lastUpdated": "2026-12-08T17:03:00.000Z"
+          "lastUpdated": "2026-12-08T17:44:51.000Z"
         },
         {
           "nodeId": "a0c2787bcbee40249bf506dfa254c426e5365218e4f1454dee556b54c1bfaf97",
@@ -649,8 +649,8 @@
           "ours": 181.9,
           "cheapest": 177.9,
           "cheapestLabel": "Jet Castle Service Station",
-          "average": 183.2,
-          "rank": 9,
+          "average": 183.1,
+          "rank": 10,
           "of": 33,
           "excluded": []
         },
@@ -671,24 +671,6 @@
   ],
   "history": {
     "brooke-garage": [
-      {
-        "date": "2026-11-08",
-        "unleaded": {
-          "ours": 165.9,
-          "cheapest": 164.5,
-          "average": 169
-        },
-        "diesel": {
-          "ours": 198.9,
-          "cheapest": 194.7,
-          "average": 198.2
-        },
-        "premiumUnleaded": {
-          "ours": 178.9,
-          "cheapest": 177.7,
-          "average": 187.5
-        }
-      },
       {
         "date": "2026-11-09",
         "unleaded": {
@@ -1204,6 +1186,24 @@
           "ours": 181.9,
           "cheapest": 177.9,
           "average": 183.2
+        },
+        "premiumUnleaded": {
+          "ours": 156.9,
+          "cheapest": 154.9,
+          "average": 168.3
+        }
+      },
+      {
+        "date": "2026-12-09",
+        "unleaded": {
+          "ours": 145.9,
+          "cheapest": 142.9,
+          "average": 148.2
+        },
+        "diesel": {
+          "ours": 181.9,
+          "cheapest": 177.9,
+          "average": 183.1
         },
         "premiumUnleaded": {
           "ours": 156.9,
