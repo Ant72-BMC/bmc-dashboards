@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Fuel Finder",
-  "checkedAt": "2026-12-09T01:30:58.541Z",
-  "changedAt": "2026-12-09T01:30:58.541Z",
+  "checkedAt": "2026-12-09T09:31:12.532Z",
+  "changedAt": "2026-12-09T09:31:12.532Z",
   "sites": [
     {
       "key": "brooke-garage",
@@ -209,9 +209,9 @@
           "role": "direct",
           "found": true,
           "unleaded": 145.9,
-          "diesel": 180.9,
+          "diesel": 179.9,
           "premiumUnleaded": 157.9,
-          "lastUpdated": "2026-12-07T05:53:02.000Z"
+          "lastUpdated": "2026-12-09T05:58:00.000Z"
         },
         {
           "nodeId": "fd07fad71453cf5a6827fc43c377e7991cc6c6f0b5d0b9994dce580f32626c26",
