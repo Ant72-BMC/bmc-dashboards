@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Fuel Finder",
-  "checkedAt": "2026-12-09T12:31:08.657Z",
-  "changedAt": "2026-12-09T12:31:08.657Z",
+  "checkedAt": "2026-12-10T07:31:24.531Z",
+  "changedAt": "2026-12-10T07:31:24.531Z",
   "sites": [
     {
       "key": "brooke-garage",
@@ -77,10 +77,10 @@
           "supermarket": false,
           "role": "direct",
           "found": true,
-          "unleaded": 147.9,
-          "diesel": 183.9,
-          "premiumUnleaded": 175.9,
-          "lastUpdated": "2026-12-07T14:43:47.000Z"
+          "unleaded": 146.9,
+          "diesel": 181.9,
+          "premiumUnleaded": 169.9,
+          "lastUpdated": "2026-12-09T15:01:21.000Z"
         },
         {
           "nodeId": "e718d546c14d35bafc3c12b50fef7186e4f4752495164553663ae07ddd55040d",
@@ -96,9 +96,9 @@
           "role": "direct",
           "found": true,
           "unleaded": 143.7,
-          "diesel": 178.7,
+          "diesel": 177.7,
           "premiumUnleaded": null,
-          "lastUpdated": "2026-12-08T16:52:17.000Z"
+          "lastUpdated": "2026-12-09T16:32:01.000Z"
         },
         {
           "nodeId": "8e436da1d04a4fe80dc9e3a547fa70ed8f006b7ad6710ac71a27f625c2ad5ceb",
@@ -114,10 +114,10 @@
           "supermarket": false,
           "role": "direct",
           "found": true,
-          "unleaded": 147.9,
-          "diesel": 183.9,
-          "premiumUnleaded": 175.9,
-          "lastUpdated": "2026-12-07T14:44:49.000Z"
+          "unleaded": 146.9,
+          "diesel": 181.9,
+          "premiumUnleaded": 169.9,
+          "lastUpdated": "2026-12-09T15:12:23.000Z"
         },
         {
           "nodeId": "7e54b71d4fc9e3cd9d0f87e6ff69184eb7001a3de05c085565c92028a6f368ef",
@@ -267,8 +267,8 @@
           "found": true,
           "unleaded": 148.9,
           "diesel": 182.9,
-          "premiumUnleaded": 175.9,
-          "lastUpdated": "2026-12-07T14:43:21.000Z"
+          "premiumUnleaded": 169.9,
+          "lastUpdated": "2026-12-09T14:59:15.000Z"
         },
         {
           "nodeId": "536e7657ccc01318e5a2e6a540247df774cd58c9be3a6a91ca887e6f84d9c244",
@@ -305,10 +305,10 @@
           "supermarket": true,
           "role": "direct",
           "found": true,
-          "unleaded": 147.9,
-          "diesel": 181.9,
-          "premiumUnleaded": 165.9,
-          "lastUpdated": "2026-12-07T18:01:35.193Z"
+          "unleaded": 146.9,
+          "diesel": 180.9,
+          "premiumUnleaded": 164.9,
+          "lastUpdated": "2026-12-09T22:59:35.104Z"
         },
         {
           "nodeId": "0687d5320b931821d20be87679773dda76e009d9fa88aea1661c6401d1c430db",
@@ -342,10 +342,10 @@
           "supermarket": false,
           "role": "direct",
           "found": true,
-          "unleaded": 147.9,
-          "diesel": 182.9,
-          "premiumUnleaded": 175.9,
-          "lastUpdated": "2026-12-08T12:04:44.000Z"
+          "unleaded": 146.9,
+          "diesel": 181.9,
+          "premiumUnleaded": 169.9,
+          "lastUpdated": "2026-12-09T14:58:02.000Z"
         },
         {
           "nodeId": "cfd6698944cf2fe3f95e079a2301ff12a1668c804e05af28de1f1f66467f16bd",
@@ -380,10 +380,10 @@
           "supermarket": false,
           "role": "direct",
           "found": true,
-          "unleaded": 149.9,
-          "diesel": 184.9,
-          "premiumUnleaded": 170.9,
-          "lastUpdated": "2026-12-07T16:30:05.000Z"
+          "unleaded": 147.9,
+          "diesel": 182.9,
+          "premiumUnleaded": 168.9,
+          "lastUpdated": "2026-12-09T15:30:02.000Z"
         },
         {
           "nodeId": "bdc5697fd7922eb4f036ba6933219a10aa875ff36a238b8ab7c0b956c1ebfd6a",
@@ -418,10 +418,10 @@
           "supermarket": false,
           "role": "direct",
           "found": true,
-          "unleaded": 149.9,
+          "unleaded": 147.9,
           "diesel": 183.9,
-          "premiumUnleaded": 175.9,
-          "lastUpdated": "2026-12-08T12:06:26.000Z"
+          "premiumUnleaded": 169.9,
+          "lastUpdated": "2026-12-09T14:57:44.000Z"
         },
         {
           "nodeId": "1e0cda47058e422fef06ed34f513aa4e4608e893449149cb8576881bc2c1ac34",
@@ -495,10 +495,10 @@
           "supermarket": false,
           "role": "direct",
           "found": true,
-          "unleaded": 149.9,
-          "diesel": 184.9,
-          "premiumUnleaded": 175.9,
-          "lastUpdated": "2026-12-07T14:43:35.000Z"
+          "unleaded": 147.9,
+          "diesel": 182.9,
+          "premiumUnleaded": 169.9,
+          "lastUpdated": "2026-12-09T14:59:16.000Z"
         },
         {
           "nodeId": "ccfb60753197614dcdc4eca32b7125a53e846dc4b10788cf51c5508a89b4efe3",
@@ -531,10 +531,10 @@
           "supermarket": true,
           "role": "direct",
           "found": true,
-          "unleaded": 144.7,
-          "diesel": 179.7,
+          "unleaded": 143.7,
+          "diesel": 178.7,
           "premiumUnleaded": null,
-          "lastUpdated": "2026-12-08T16:40:22.000Z"
+          "lastUpdated": "2026-12-09T16:36:05.000Z"
         },
         {
           "nodeId": "10db311a51182bd42771ad326b1d2f930265a24c6f8bbab5698fde99f0cf64eb",
@@ -551,9 +551,9 @@
           "role": "direct",
           "found": true,
           "unleaded": 149.9,
-          "diesel": 186.9,
-          "premiumUnleaded": 175.9,
-          "lastUpdated": "2026-12-05T14:12:16.000Z"
+          "diesel": 185.9,
+          "premiumUnleaded": 169.9,
+          "lastUpdated": "2026-12-09T14:54:37.000Z"
         },
         {
           "nodeId": "32c0cae9f7bdf46f21d10411158d3be533d82bd067c20c8888a6124f396856ef",
@@ -611,9 +611,9 @@
           "role": "direct",
           "found": true,
           "unleaded": 148.9,
-          "diesel": 185.9,
+          "diesel": 184.9,
           "premiumUnleaded": 164.9,
-          "lastUpdated": "2026-12-08T14:01:27.000Z"
+          "lastUpdated": "2026-12-09T16:33:39.000Z"
         },
         {
           "nodeId": "127544094681fa89a9dce0a4d20a345e6151e53d89acb49555b6aec6ccd7da24",
@@ -640,30 +640,29 @@
           "ours": 145.9,
           "cheapest": 142.9,
           "cheapestLabel": "Jet Castle Service Station",
-          "average": 148.2,
+          "average": 147.9,
           "rank": 8,
           "of": 33,
           "excluded": []
         },
         "diesel": {
           "ours": 181.9,
-          "cheapest": 177.9,
-          "cheapestLabel": "Jet Castle Service Station",
-          "average": 183,
-          "rank": 10,
+          "cheapest": 177.7,
+          "cheapestLabel": "Asda Hall Road",
+          "average": 182.6,
+          "rank": 11,
           "of": 33,
           "excluded": []
         },
         "premiumUnleaded": {
           "ours": 156.9,
-          "cheapest": 154.9,
-          "cheapestLabel": "Tesco Harford Bridge",
-          "average": 168.1,
-          "rank": 3,
-          "of": 28,
+          "cheapest": 154.7,
+          "cheapestLabel": "Harvest Energy (Progress Fuels)",
+          "average": 166,
+          "rank": 4,
+          "of": 29,
           "excluded": [
-            "Shell Hales",
-            "Harvest Energy (Progress Fuels)"
+            "Shell Hales"
           ]
         }
       }
@@ -671,24 +670,6 @@
   ],
   "history": {
     "brooke-garage": [
-      {
-        "date": "2026-11-09",
-        "unleaded": {
-          "ours": 165.9,
-          "cheapest": 164.5,
-          "average": 169
-        },
-        "diesel": {
-          "ours": 198.9,
-          "cheapest": 194.7,
-          "average": 198.2
-        },
-        "premiumUnleaded": {
-          "ours": 178.9,
-          "cheapest": 177.7,
-          "average": 187.4
-        }
-      },
       {
         "date": "2026-11-10",
         "unleaded": {
@@ -1209,6 +1190,24 @@
           "ours": 156.9,
           "cheapest": 154.9,
           "average": 168.1
+        }
+      },
+      {
+        "date": "2026-12-10",
+        "unleaded": {
+          "ours": 145.9,
+          "cheapest": 142.9,
+          "average": 147.9
+        },
+        "diesel": {
+          "ours": 181.9,
+          "cheapest": 177.7,
+          "average": 182.6
+        },
+        "premiumUnleaded": {
+          "ours": 156.9,
+          "cheapest": 154.7,
+          "average": 166
         }
       }
     ]
