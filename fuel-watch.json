@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Fuel Finder",
-  "checkedAt": "2026-12-12T01:31:11.346Z",
-  "changedAt": "2026-12-12T01:31:11.346Z",
+  "checkedAt": "2026-12-12T07:31:24.455Z",
+  "changedAt": "2026-12-12T07:31:24.455Z",
   "sites": [
     {
       "key": "brooke-garage",
@@ -172,9 +172,9 @@
           "role": "direct",
           "found": true,
           "unleaded": 146.9,
-          "diesel": 181.9,
+          "diesel": 180.9,
           "premiumUnleaded": 158.9,
-          "lastUpdated": "2026-12-07T06:05:25.000Z"
+          "lastUpdated": "2026-12-12T05:57:18.000Z"
         },
         {
           "nodeId": "9413600ac2534b2d02b6927a2b8edafc482b6d5add45b8bd8c6f15a672373911",
@@ -650,7 +650,7 @@
           "cheapest": 176.6,
           "cheapestLabel": "Jet Castle Service Station",
           "average": 181.7,
-          "rank": 12,
+          "rank": 13,
           "of": 33,
           "excluded": []
         },
