@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Fuel Finder",
-  "checkedAt": "2026-12-14T18:31:29.753Z",
-  "changedAt": "2026-12-14T18:31:29.753Z",
+  "checkedAt": "2026-12-14T23:31:26.703Z",
+  "changedAt": "2026-12-14T23:31:26.703Z",
   "sites": [
     {
       "key": "brooke-garage",
@@ -306,9 +306,9 @@
           "role": "direct",
           "found": true,
           "unleaded": 144.9,
-          "diesel": 179.9,
+          "diesel": 177.9,
           "premiumUnleaded": 162.9,
-          "lastUpdated": "2026-12-13T11:05:56.000Z"
+          "lastUpdated": "2026-12-14T23:05:38.000Z"
         },
         {
           "nodeId": "0687d5320b931821d20be87679773dda76e009d9fa88aea1661c6401d1c430db",
@@ -513,10 +513,10 @@
           "supermarket": false,
           "role": "direct",
           "found": true,
-          "unleaded": 147.9,
-          "diesel": 182.9,
-          "premiumUnleaded": 166.9,
-          "lastUpdated": "2026-12-11T21:11:19.000Z"
+          "unleaded": 146.9,
+          "diesel": 181.9,
+          "premiumUnleaded": 165.9,
+          "lastUpdated": "2026-12-14T21:07:29.000Z"
         },
         {
           "nodeId": "60c0b8586b396f86bbbe0d8d9804026bf3291f479b7ae65d6e1d6696f7738838",
@@ -649,7 +649,7 @@
           "ours": 177.9,
           "cheapest": 175.9,
           "cheapestLabel": "Morrisons Albion Way",
-          "average": 180.2,
+          "average": 180.1,
           "rank": 6,
           "of": 33,
           "excluded": []
@@ -658,7 +658,7 @@
           "ours": 156.9,
           "cheapest": 153.9,
           "cheapestLabel": "Tesco Harford Bridge",
-          "average": 165,
+          "average": 164.9,
           "rank": 6,
           "of": 29,
           "excluded": [
@@ -1202,12 +1202,12 @@
         "diesel": {
           "ours": 177.9,
           "cheapest": 175.9,
-          "average": 180.2
+          "average": 180.1
         },
         "premiumUnleaded": {
           "ours": 156.9,
           "cheapest": 153.9,
-          "average": 165
+          "average": 164.9
         }
       }
     ]
