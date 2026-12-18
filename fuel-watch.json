@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Fuel Finder",
-  "checkedAt": "2026-12-18T04:31:28.426Z",
-  "changedAt": "2026-12-18T04:31:28.426Z",
+  "checkedAt": "2026-12-18T08:31:08.169Z",
+  "changedAt": "2026-12-18T08:31:08.169Z",
   "sites": [
     {
       "key": "brooke-garage",
@@ -591,10 +591,10 @@
             "premiumUnleaded"
           ],
           "found": true,
-          "unleaded": 149.9,
-          "diesel": 184.9,
+          "unleaded": 147.9,
+          "diesel": 180.9,
           "premiumUnleaded": null,
-          "lastUpdated": "2026-12-11T16:12:44.000Z"
+          "lastUpdated": "2026-12-18T08:27:54.000Z"
         },
         {
           "nodeId": "e44701c4606125946ba3e910d7d4f37743c8e70651d5f221dc33516714063701",
@@ -649,7 +649,7 @@
           "ours": 177.9,
           "cheapest": 174.9,
           "cheapestLabel": "Morrisons Albion Way",
-          "average": 178.9,
+          "average": 178.8,
           "rank": 13,
           "of": 33,
           "excluded": []
@@ -1204,7 +1204,7 @@
         "diesel": {
           "ours": 177.9,
           "cheapest": 174.9,
-          "average": 178.9
+          "average": 178.8
         },
         "premiumUnleaded": {
           "ours": 156.9,
