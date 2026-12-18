@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Fuel Finder",
-  "checkedAt": "2026-12-18T08:31:08.169Z",
-  "changedAt": "2026-12-18T08:31:08.169Z",
+  "checkedAt": "2026-12-18T22:31:18.041Z",
+  "changedAt": "2026-12-18T22:31:18.041Z",
   "sites": [
     {
       "key": "brooke-garage",
@@ -77,10 +77,10 @@
           "supermarket": false,
           "role": "direct",
           "found": true,
-          "unleaded": 145.9,
+          "unleaded": 144.9,
           "diesel": 176.9,
           "premiumUnleaded": 169.9,
-          "lastUpdated": "2026-12-17T12:38:23.000Z"
+          "lastUpdated": "2026-12-18T12:04:07.000Z"
         },
         {
           "nodeId": "e718d546c14d35bafc3c12b50fef7186e4f4752495164553663ae07ddd55040d",
@@ -114,10 +114,10 @@
           "supermarket": false,
           "role": "direct",
           "found": true,
-          "unleaded": 145.9,
+          "unleaded": 144.9,
           "diesel": 176.9,
           "premiumUnleaded": 169.9,
-          "lastUpdated": "2026-12-17T12:33:32.000Z"
+          "lastUpdated": "2026-12-18T12:12:20.000Z"
         },
         {
           "nodeId": "7e54b71d4fc9e3cd9d0f87e6ff69184eb7001a3de05c085565c92028a6f368ef",
@@ -153,10 +153,10 @@
           "supermarket": false,
           "role": "direct",
           "found": true,
-          "unleaded": 145.9,
+          "unleaded": 144.9,
           "diesel": 176.9,
           "premiumUnleaded": 169.9,
-          "lastUpdated": "2026-12-17T18:03:03.000Z"
+          "lastUpdated": "2026-12-18T09:33:03.000Z"
         },
         {
           "nodeId": "b2b99cc5942e1d768c817dfe9906b7953cad11dad6950110bd3cdf2b1e96bbfe",
@@ -247,9 +247,9 @@
           "role": "direct",
           "found": true,
           "unleaded": 140.9,
-          "diesel": 174.9,
+          "diesel": 173.9,
           "premiumUnleaded": 158.9,
-          "lastUpdated": "2026-12-16T11:04:14.000Z"
+          "lastUpdated": "2026-12-18T10:56:30.000Z"
         },
         {
           "nodeId": "3a84eeda3951eed9a28fca74be208b8dcfeb591df0429087e5af73ab55982432",
@@ -285,10 +285,10 @@
           "supermarket": false,
           "role": "direct",
           "found": true,
-          "unleaded": 155.4,
-          "diesel": 178.8,
+          "unleaded": 159,
+          "diesel": 183.5,
           "premiumUnleaded": 170.4,
-          "lastUpdated": "2026-12-14T08:58:19.000Z"
+          "lastUpdated": "2026-12-18T10:15:27.000Z"
         },
         {
           "nodeId": "04dbf02f9ac114bfc8e89e96f7172b5b87a5b58f3d8dfed947ac242be4e741f5",
@@ -342,10 +342,10 @@
           "supermarket": false,
           "role": "direct",
           "found": true,
-          "unleaded": 146.9,
-          "diesel": 177.9,
+          "unleaded": 144.9,
+          "diesel": 176.9,
           "premiumUnleaded": 169.9,
-          "lastUpdated": "2026-12-15T11:52:47.000Z"
+          "lastUpdated": "2026-12-18T12:04:14.000Z"
         },
         {
           "nodeId": "cfd6698944cf2fe3f95e079a2301ff12a1668c804e05af28de1f1f66467f16bd",
@@ -551,9 +551,9 @@
           "role": "direct",
           "found": true,
           "unleaded": 146.9,
-          "diesel": 181.9,
+          "diesel": 179.9,
           "premiumUnleaded": 169.9,
-          "lastUpdated": "2026-12-15T11:52:30.000Z"
+          "lastUpdated": "2026-12-18T12:07:59.000Z"
         },
         {
           "nodeId": "32c0cae9f7bdf46f21d10411158d3be533d82bd067c20c8888a6124f396856ef",
@@ -569,10 +569,10 @@
           "supermarket": false,
           "role": "direct",
           "found": true,
-          "unleaded": 148.9,
-          "diesel": 182.9,
-          "premiumUnleaded": 168.9,
-          "lastUpdated": "2026-12-17T10:27:53.000Z"
+          "unleaded": 147.9,
+          "diesel": 181.9,
+          "premiumUnleaded": 167.9,
+          "lastUpdated": "2026-12-18T10:18:33.000Z"
         },
         {
           "nodeId": "53b28468e07172ef5def62f64cc642dfcb3f73794df1d6078bd45230b45c718a",
@@ -640,17 +640,17 @@
           "ours": 145.9,
           "cheapest": 140.9,
           "cheapestLabel": "Jet Castle Service Station",
-          "average": 145.8,
-          "rank": 15,
+          "average": 145.7,
+          "rank": 19,
           "of": 33,
           "excluded": []
         },
         "diesel": {
           "ours": 177.9,
-          "cheapest": 174.9,
-          "cheapestLabel": "Morrisons Albion Way",
-          "average": 178.8,
-          "rank": 13,
+          "cheapest": 173.9,
+          "cheapestLabel": "Jet Castle Service Station",
+          "average": 178.7,
+          "rank": 14,
           "of": 33,
           "excluded": []
         },
@@ -1199,12 +1199,12 @@
         "unleaded": {
           "ours": 145.9,
           "cheapest": 140.9,
-          "average": 145.8
+          "average": 145.7
         },
         "diesel": {
           "ours": 177.9,
-          "cheapest": 174.9,
-          "average": 178.8
+          "cheapest": 173.9,
+          "average": 178.7
         },
         "premiumUnleaded": {
           "ours": 156.9,
