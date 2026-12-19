@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Fuel Finder",
-  "checkedAt": "2026-12-19T07:31:10.945Z",
-  "changedAt": "2026-12-19T07:31:10.945Z",
+  "checkedAt": "2026-12-19T13:31:26.941Z",
+  "changedAt": "2026-12-19T13:31:26.941Z",
   "sites": [
     {
       "key": "brooke-garage",
@@ -78,9 +78,9 @@
           "role": "direct",
           "found": true,
           "unleaded": 144.9,
-          "diesel": 176.9,
+          "diesel": 175.9,
           "premiumUnleaded": 169.9,
-          "lastUpdated": "2026-12-18T12:04:07.000Z"
+          "lastUpdated": "2026-12-19T10:12:49.000Z"
         },
         {
           "nodeId": "e718d546c14d35bafc3c12b50fef7186e4f4752495164553663ae07ddd55040d",
@@ -419,9 +419,9 @@
           "role": "direct",
           "found": true,
           "unleaded": 146.9,
-          "diesel": 179.9,
+          "diesel": 178.9,
           "premiumUnleaded": 169.9,
-          "lastUpdated": "2026-12-14T12:17:15.000Z"
+          "lastUpdated": "2026-12-19T10:09:45.000Z"
         },
         {
           "nodeId": "1e0cda47058e422fef06ed34f513aa4e4608e893449149cb8576881bc2c1ac34",
@@ -649,7 +649,7 @@
           "ours": 177.9,
           "cheapest": 173.9,
           "cheapestLabel": "Jet Castle Service Station",
-          "average": 178.7,
+          "average": 178.6,
           "rank": 14,
           "of": 33,
           "excluded": []
@@ -1204,7 +1204,7 @@
         "diesel": {
           "ours": 177.9,
           "cheapest": 173.9,
-          "average": 178.7
+          "average": 178.6
         },
         "premiumUnleaded": {
           "ours": 156.9,
