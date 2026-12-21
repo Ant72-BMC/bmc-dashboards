@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Fuel Finder",
-  "checkedAt": "2026-12-20T20:31:21.131Z",
-  "changedAt": "2026-12-20T20:31:21.131Z",
+  "checkedAt": "2026-12-21T00:31:09.607Z",
+  "changedAt": "2026-12-21T00:31:09.607Z",
   "sites": [
     {
       "key": "brooke-garage",
@@ -305,10 +305,10 @@
           "supermarket": true,
           "role": "direct",
           "found": true,
-          "unleaded": 143.9,
-          "diesel": 176.9,
-          "premiumUnleaded": 165.9,
-          "lastUpdated": "2026-12-17T23:06:20.000Z"
+          "unleaded": 144.9,
+          "diesel": 177.9,
+          "premiumUnleaded": 166.9,
+          "lastUpdated": "2026-12-20T23:00:46.000Z"
         },
         {
           "nodeId": "0687d5320b931821d20be87679773dda76e009d9fa88aea1661c6401d1c430db",
@@ -649,8 +649,8 @@
           "ours": 177.9,
           "cheapest": 173.9,
           "cheapestLabel": "Jet Castle Service Station",
-          "average": 178.6,
-          "rank": 14,
+          "average": 178.7,
+          "rank": 13,
           "of": 33,
           "excluded": []
         },
@@ -672,24 +672,6 @@
   ],
   "history": {
     "brooke-garage": [
-      {
-        "date": "2026-11-20",
-        "unleaded": {
-          "ours": 159.9,
-          "cheapest": 155.9,
-          "average": 160.8
-        },
-        "diesel": {
-          "ours": 191.9,
-          "cheapest": 187.9,
-          "average": 192.9
-        },
-        "premiumUnleaded": {
-          "ours": 169.9,
-          "cheapest": 167.9,
-          "average": 179.1
-        }
-      },
       {
         "date": "2026-11-21",
         "unleaded": {
@@ -1205,6 +1187,24 @@
           "ours": 177.9,
           "cheapest": 173.9,
           "average": 178.6
+        },
+        "premiumUnleaded": {
+          "ours": 156.9,
+          "cheapest": 153.9,
+          "average": 165.2
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "unleaded": {
+          "ours": 145.9,
+          "cheapest": 140.9,
+          "average": 145.7
+        },
+        "diesel": {
+          "ours": 177.9,
+          "cheapest": 173.9,
+          "average": 178.7
         },
         "premiumUnleaded": {
           "ours": 156.9,
