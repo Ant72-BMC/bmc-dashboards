@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Fuel Finder",
-  "checkedAt": "2026-12-21T17:31:08.144Z",
-  "changedAt": "2026-12-21T17:31:08.144Z",
+  "checkedAt": "2026-12-21T18:30:59.817Z",
+  "changedAt": "2026-12-21T18:30:59.817Z",
   "sites": [
     {
       "key": "brooke-garage",
@@ -96,9 +96,9 @@
           "role": "direct",
           "found": true,
           "unleaded": 141.7,
-          "diesel": 175.7,
+          "diesel": 174.7,
           "premiumUnleaded": null,
-          "lastUpdated": "2026-12-15T14:47:25.000Z"
+          "lastUpdated": "2026-12-21T17:51:54.000Z"
         },
         {
           "nodeId": "8e436da1d04a4fe80dc9e3a547fa70ed8f006b7ad6710ac71a27f625c2ad5ceb",
@@ -531,10 +531,10 @@
           "supermarket": true,
           "role": "direct",
           "found": true,
-          "unleaded": 142.7,
-          "diesel": 176.7,
+          "unleaded": 141.7,
+          "diesel": 175.7,
           "premiumUnleaded": null,
-          "lastUpdated": "2026-12-16T12:45:59.000Z"
+          "lastUpdated": "2026-12-21T17:54:46.000Z"
         },
         {
           "nodeId": "10db311a51182bd42771ad326b1d2f930265a24c6f8bbab5698fde99f0cf64eb",
@@ -640,7 +640,7 @@
           "ours": 145.9,
           "cheapest": 140.9,
           "cheapestLabel": "Jet Castle Service Station",
-          "average": 145.8,
+          "average": 145.7,
           "rank": 18,
           "of": 33,
           "excluded": []
@@ -649,7 +649,7 @@
           "ours": 177.9,
           "cheapest": 173.9,
           "cheapestLabel": "Jet Castle Service Station",
-          "average": 178.5,
+          "average": 178.4,
           "rank": 13,
           "of": 33,
           "excluded": []
@@ -1199,12 +1199,12 @@
         "unleaded": {
           "ours": 145.9,
           "cheapest": 140.9,
-          "average": 145.8
+          "average": 145.7
         },
         "diesel": {
           "ours": 177.9,
           "cheapest": 173.9,
-          "average": 178.5
+          "average": 178.4
         },
         "premiumUnleaded": {
           "ours": 156.9,
