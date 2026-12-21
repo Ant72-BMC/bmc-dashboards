@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Fuel Finder",
-  "checkedAt": "2026-12-21T08:31:02.763Z",
-  "changedAt": "2026-12-21T00:31:09.607Z",
+  "checkedAt": "2026-12-21T13:31:18.552Z",
+  "changedAt": "2026-12-21T13:31:18.552Z",
   "sites": [
     {
       "key": "brooke-garage",
@@ -305,10 +305,10 @@
           "supermarket": true,
           "role": "direct",
           "found": true,
-          "unleaded": 144.9,
-          "diesel": 177.9,
-          "premiumUnleaded": 166.9,
-          "lastUpdated": "2026-12-20T23:00:46.000Z"
+          "unleaded": 146.9,
+          "diesel": 179.9,
+          "premiumUnleaded": 164.9,
+          "lastUpdated": "2026-12-21T09:45:56.000Z"
         },
         {
           "nodeId": "0687d5320b931821d20be87679773dda76e009d9fa88aea1661c6401d1c430db",
@@ -570,9 +570,9 @@
           "role": "direct",
           "found": true,
           "unleaded": 147.9,
-          "diesel": 181.9,
+          "diesel": 179.9,
           "premiumUnleaded": 167.9,
-          "lastUpdated": "2026-12-18T10:18:33.000Z"
+          "lastUpdated": "2026-12-21T12:12:41.000Z"
         },
         {
           "nodeId": "53b28468e07172ef5def62f64cc642dfcb3f73794df1d6078bd45230b45c718a",
@@ -640,8 +640,8 @@
           "ours": 145.9,
           "cheapest": 140.9,
           "cheapestLabel": "Jet Castle Service Station",
-          "average": 145.7,
-          "rank": 19,
+          "average": 145.8,
+          "rank": 18,
           "of": 33,
           "excluded": []
         },
@@ -658,7 +658,7 @@
           "ours": 156.9,
           "cheapest": 153.9,
           "cheapestLabel": "Tesco Norwich Extra",
-          "average": 165.2,
+          "average": 165.1,
           "rank": 4,
           "of": 27,
           "excluded": [
@@ -1199,7 +1199,7 @@
         "unleaded": {
           "ours": 145.9,
           "cheapest": 140.9,
-          "average": 145.7
+          "average": 145.8
         },
         "diesel": {
           "ours": 177.9,
@@ -1209,7 +1209,7 @@
         "premiumUnleaded": {
           "ours": 156.9,
           "cheapest": 153.9,
-          "average": 165.2
+          "average": 165.1
         }
       }
     ]
