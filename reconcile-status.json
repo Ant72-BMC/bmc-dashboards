@@ -1,25 +1,23 @@
 {
-  "timestamp": "2026-12-22T09:00:02.269Z",
+  "timestamp": "2026-12-22T13:00:03.263Z",
   "ok": true,
-  "match": false,
-  "autotraderTotal": 456,
+  "match": true,
+  "autotraderTotal": 455,
   "sanityTotal": 455,
   "onWebsiteTotal": 425,
   "hiddenFromWebsiteTotal": 30,
   "byAdvertiser": {
     "833349": {
       "location": "Brooke",
-      "autotrader": 302,
-      "sanity": 301,
-      "onWebsite": 271,
+      "autotrader": 300,
+      "sanity": 300,
+      "onWebsite": 270,
       "hiddenFromWebsite": 30,
-      "match": false,
-      "diff": -1,
+      "match": true,
+      "diff": 0,
       "onlyInSanity": [],
       "onlyInSanityTruncated": false,
-      "onlyInAutotrader": [
-        "MV16CLY"
-      ],
+      "onlyInAutotrader": [],
       "onlyInAutotraderTruncated": false
     },
     "10043362": {
@@ -37,9 +35,9 @@
     },
     "10052152": {
       "location": "Swainsthorpe",
-      "autotrader": 52,
-      "sanity": 52,
-      "onWebsite": 52,
+      "autotrader": 53,
+      "sanity": 53,
+      "onWebsite": 53,
       "hiddenFromWebsite": 0,
       "match": true,
       "diff": 0,
