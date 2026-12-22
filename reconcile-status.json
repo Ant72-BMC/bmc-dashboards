@@ -1,24 +1,23 @@
 {
-  "timestamp": "2026-12-21T17:00:02.709Z",
+  "timestamp": "2026-12-22T09:00:02.269Z",
   "ok": true,
   "match": false,
-  "autotraderTotal": 457,
+  "autotraderTotal": 456,
   "sanityTotal": 455,
   "onWebsiteTotal": 425,
   "hiddenFromWebsiteTotal": 30,
   "byAdvertiser": {
     "833349": {
       "location": "Brooke",
-      "autotrader": 303,
+      "autotrader": 302,
       "sanity": 301,
       "onWebsite": 271,
       "hiddenFromWebsite": 30,
       "match": false,
-      "diff": -2,
+      "diff": -1,
       "onlyInSanity": [],
       "onlyInSanityTruncated": false,
       "onlyInAutotrader": [
-        "GP68TVN",
         "MV16CLY"
       ],
       "onlyInAutotraderTruncated": false
