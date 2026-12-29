@@ -1,53 +1,47 @@
 {
-  "timestamp": "2026-12-29T13:00:01.599Z",
+  "timestamp": "2026-12-29T17:00:02.574Z",
   "ok": true,
-  "match": false,
-  "autotraderTotal": 448,
-  "sanityTotal": 449,
-  "onWebsiteTotal": 419,
+  "match": true,
+  "autotraderTotal": 445,
+  "sanityTotal": 445,
+  "onWebsiteTotal": 415,
   "hiddenFromWebsiteTotal": 30,
   "byAdvertiser": {
     "833349": {
       "location": "Brooke",
-      "autotrader": 298,
-      "sanity": 299,
-      "onWebsite": 269,
+      "autotrader": 292,
+      "sanity": 292,
+      "onWebsite": 262,
       "hiddenFromWebsite": 30,
-      "match": false,
-      "diff": 1,
-      "onlyInSanity": [
-        "KP13AVG"
-      ],
+      "match": true,
+      "diff": 0,
+      "onlyInSanity": [],
       "onlyInSanityTruncated": false,
       "onlyInAutotrader": [],
       "onlyInAutotraderTruncated": false
     },
     "10043362": {
       "location": "Norwich",
-      "autotrader": 104,
-      "sanity": 103,
-      "onWebsite": 103,
+      "autotrader": 102,
+      "sanity": 102,
+      "onWebsite": 102,
       "hiddenFromWebsite": 0,
-      "match": false,
-      "diff": -1,
+      "match": true,
+      "diff": 0,
       "onlyInSanity": [],
       "onlyInSanityTruncated": false,
-      "onlyInAutotrader": [
-        "AO25YHF"
-      ],
+      "onlyInAutotrader": [],
       "onlyInAutotraderTruncated": false
     },
     "10052152": {
       "location": "Swainsthorpe",
-      "autotrader": 46,
-      "sanity": 47,
-      "onWebsite": 47,
+      "autotrader": 51,
+      "sanity": 51,
+      "onWebsite": 51,
       "hiddenFromWebsite": 0,
-      "match": false,
-      "diff": 1,
-      "onlyInSanity": [
-        "AO25YHF"
-      ],
+      "match": true,
+      "diff": 0,
+      "onlyInSanity": [],
       "onlyInSanityTruncated": false,
       "onlyInAutotrader": [],
       "onlyInAutotraderTruncated": false
