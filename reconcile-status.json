@@ -1,27 +1,22 @@
 {
-  "timestamp": "2026-12-29T09:00:01.791Z",
+  "timestamp": "2026-12-29T13:00:01.599Z",
   "ok": true,
-  "match": true,
-  "autotraderTotal": 451,
-  "sanityTotal": 451,
-  "onWebsiteTotal": 421,
+  "match": false,
+  "autotraderTotal": 448,
+  "sanityTotal": 449,
+  "onWebsiteTotal": 419,
   "hiddenFromWebsiteTotal": 30,
   "byAdvertiser": {
     "833349": {
       "location": "Brooke",
-      "autotrader": 296,
-      "sanity": 302,
-      "onWebsite": 272,
+      "autotrader": 298,
+      "sanity": 299,
+      "onWebsite": 269,
       "hiddenFromWebsite": 30,
       "match": false,
-      "diff": 6,
+      "diff": 1,
       "onlyInSanity": [
-        "AP62RTZ",
-        "GF21JVV",
-        "KT23OLW",
-        "OU22LPP",
-        "S20LEF",
-        "SG19ZDU"
+        "KP13AVG"
       ],
       "onlyInSanityTruncated": false,
       "onlyInAutotrader": [],
@@ -29,35 +24,32 @@
     },
     "10043362": {
       "location": "Norwich",
-      "autotrader": 103,
+      "autotrader": 104,
       "sanity": 103,
       "onWebsite": 103,
       "hiddenFromWebsite": 0,
-      "match": true,
-      "diff": 0,
+      "match": false,
+      "diff": -1,
       "onlyInSanity": [],
       "onlyInSanityTruncated": false,
-      "onlyInAutotrader": [],
+      "onlyInAutotrader": [
+        "AO25YHF"
+      ],
       "onlyInAutotraderTruncated": false
     },
     "10052152": {
       "location": "Swainsthorpe",
-      "autotrader": 52,
-      "sanity": 46,
-      "onWebsite": 46,
+      "autotrader": 46,
+      "sanity": 47,
+      "onWebsite": 47,
       "hiddenFromWebsite": 0,
       "match": false,
-      "diff": -6,
-      "onlyInSanity": [],
-      "onlyInSanityTruncated": false,
-      "onlyInAutotrader": [
-        "AP62RTZ",
-        "GF21JVV",
-        "KT23OLW",
-        "OU22LPP",
-        "S20LEF",
-        "SG19ZDU"
+      "diff": 1,
+      "onlyInSanity": [
+        "AO25YHF"
       ],
+      "onlyInSanityTruncated": false,
+      "onlyInAutotrader": [],
       "onlyInAutotraderTruncated": false
     }
   },
