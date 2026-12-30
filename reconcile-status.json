@@ -1,30 +1,34 @@
 {
-  "timestamp": "2026-12-30T09:00:01.428Z",
+  "timestamp": "2026-12-30T13:00:01.782Z",
   "ok": true,
   "match": true,
-  "autotraderTotal": 445,
-  "sanityTotal": 445,
-  "onWebsiteTotal": 415,
+  "autotraderTotal": 442,
+  "sanityTotal": 442,
+  "onWebsiteTotal": 412,
   "hiddenFromWebsiteTotal": 30,
   "byAdvertiser": {
     "833349": {
       "location": "Brooke",
-      "autotrader": 292,
-      "sanity": 292,
-      "onWebsite": 262,
+      "autotrader": 288,
+      "sanity": 288,
+      "onWebsite": 258,
       "hiddenFromWebsite": 30,
       "match": true,
       "diff": 0,
-      "onlyInSanity": [],
+      "onlyInSanity": [
+        "AU16ZXF"
+      ],
       "onlyInSanityTruncated": false,
-      "onlyInAutotrader": [],
+      "onlyInAutotrader": [
+        "SG19ZDU"
+      ],
       "onlyInAutotraderTruncated": false
     },
     "10043362": {
       "location": "Norwich",
-      "autotrader": 102,
-      "sanity": 102,
-      "onWebsite": 102,
+      "autotrader": 103,
+      "sanity": 103,
+      "onWebsite": 103,
       "hiddenFromWebsite": 0,
       "match": true,
       "diff": 0,
